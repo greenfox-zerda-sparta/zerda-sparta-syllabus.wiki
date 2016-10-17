@@ -55,3 +55,5 @@
 - GitHub: https://github.com/greenfox-zerda-sparta/
 - Trello: https://trello.com/zerda1
 - Slack: https://greenfox-zerda.slack.com/
+- Calendar: 
+https://calendar.google.com/calendar/ical/qmtovhoticeji2lutttb4mtrrc%40group.calendar.google.com/public/basic.ics
