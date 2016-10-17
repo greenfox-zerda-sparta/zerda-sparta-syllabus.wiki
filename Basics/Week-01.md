@@ -13,4 +13,4 @@ The competences that you are expected to master this week:
 - [Detailed list of knowledge and skills for the Tools and Coding module](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/knowledge-skills-cli.md)
 
 ## Project for the week
-Understanding the tools - the computer, the internet, the browser, git, the command line, the editor, and the kanban board - while building #a simple CV with HTML and CSS#.
+Understanding the tools - the computer, the internet, the browser, git, the command line, the editor, and the kanban board - while building **a simple CV with HTML and CSS**.
