@@ -28,6 +28,7 @@
   - Slack
   - Trello
   - GitHub
+  - Calendar
 
 - Mentoring
   - 3 mentors
