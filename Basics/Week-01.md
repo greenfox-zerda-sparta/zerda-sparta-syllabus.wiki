@@ -6,7 +6,7 @@
  - Tuesday: [Introduction](/greenfox-zerda-sparta/zerda-sparta-syllabus/wiki/Introduction), [Your first website](https://github.com/greenfox-academy/teaching-materials/tree/master/tools-and-coding/first-website)
  - Wednesday: [Command-line, GIT](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/command-line)
  - Thursday: [HTML, CSS, ImageMagic](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/html-css-imagemagic)
- - Friday: [Create your own CV](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/cv)
+ - Friday: [Create your own CV](https://github.com/greenfox-academy/teaching-materials/blob/master/tools-and-coding/project-cv)
 
 ## Knowledge and Skills
 The competences that you are expected to master this week:
