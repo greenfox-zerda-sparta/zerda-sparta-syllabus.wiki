@@ -10,7 +10,7 @@
 
 ## Knowledge and Skills
 The competences that you are expected to master this week:
-- [Detailed list of knowledge and skills for the Tools and Coding module](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-basics/knowledge-skills.md)
+- [Detailed list of knowledge and skills for the C++ basics module](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-basics/knowledge-skills.md)
 
 ## Project for the week
 **Create simple string manipulation functions**.
