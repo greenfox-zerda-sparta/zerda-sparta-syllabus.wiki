@@ -8,7 +8,5 @@
 
 ## Knowledge and Skills
 The competences that you are expected to master this week:
-- [Detailed list of knowledge and skills for the C++ basics module](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-datastructures/knowledge-skills.md)
+- [Detailed list of knowledge and skills for the C++ datastructures module](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-datastructures/knowledge-skills.md)
 
-## Project for the week
-**Create simple string manipulation functions**.
