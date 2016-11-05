@@ -5,8 +5,8 @@
  - Monday: Training and Code-review
  - Tuesday: [Class](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-oo/class)
  - Wednesday: [Inheritance](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-oo/inheritance)
- - Thursday: [File operations]((https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-oo/file-operations)
- - Friday: [Project]((https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-oo/project)
+ - Thursday: [File operations](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-oo/file-operations)
+ - Friday: [Project](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-oo/project)
 
 ## Knowledge and Skills
 The competences that you are expected to master this week:
