@@ -1,5 +1,5 @@
 # C++ Object Oriented Practice
-**
+*Create bigger programs using classes*
 
 ## Days
  - Monday: [Practice](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-oo/oo-practice)
