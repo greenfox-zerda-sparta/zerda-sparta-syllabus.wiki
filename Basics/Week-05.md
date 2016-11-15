@@ -4,9 +4,7 @@
 ## Days
  - Monday: [Practice](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-oo/oo-practice)
  - Tuesday: [File manipulation](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-oo/file-manipulation)
- - Wednesday: 
- - Thursday: 
- - Friday: 
+ - Wednesday, Thursday, Friday: [Command Line Todo App](https://github.com/greenfox-academy/teaching-materials/tree/master/cpp-oo/command-line-todo-app) 
 
 ## Knowledge and Skills
 The competences that you are expected to master this week:
