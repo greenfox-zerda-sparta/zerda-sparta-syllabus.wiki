@@ -4,7 +4,7 @@
 ## Days
  - Monday: Preprocessors
  - Tuesday: [Iterators and Map](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-std/map)
- - Wednesday: [Interface and Copy constructor](https://github.com/greenfox-academy/teaching-mate2rials/tree/master/cpp-)
+ - Wednesday: [Interface and Copy constructor](https://github.com/greenfox-academy/teaching-mate2rials/tree/master/cpp-oo/interface)
  - Thursday: [Fractals and recursion](https://github.com/greenfox-academy/teaching-materials/tree/master/cpp-)
  - Friday: [Fractals and recursion](https://github.com/greenfox-academy/teaching-materials/tree/master/cpp-)
 
