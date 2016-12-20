@@ -4,9 +4,7 @@
 ## Days
  - Monday: [Unit testing](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-testing/unit-tests)
  - Tuesday: [TDD](https://github.com/greenfox-academy/teaching-materials/blob/master/cpp-testing/tdd)
- - Wednesday: [SDL game](https://github.com/greenfox-academy/teaching-materials/tree/master/cpp-)
- - Thursday: [SDL game](https://github.com/greenfox-academy/teaching-materials/tree/master/cpp-)
- - Friday: [SDL game](https://github.com/greenfox-academy/teaching-materials/tree/master/cpp-)
+ - Wednesday, Thursday, Friday: [SDL game](https://github.com/greenfox-academy/teaching-materials/tree/master/cpp-project)
 
 ## Knowledge and Skills
 The competences that you are expected to master this week:
